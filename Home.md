@@ -1,1 +1,1 @@
-Welcome to the 24_HRD_Python-Project wiki!
+24년도 HRD 파이썬 크롤링 프로젝트입니다.
